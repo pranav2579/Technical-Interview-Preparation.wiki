@@ -133,5 +133,8 @@ Topics to prepare:
 1. HTML : w3 schools, Codeacademy
 1. CSS, w3 schools, Codeacademy
 1. Javascript: Codeacademy 
-1. Angular JS
+1. Angular JS 
+1. BootStrap
+1. React JS
+1. JQuery
 1. node.js: https://www.youtube.com/watch?v=czmulJ9NBP0&list=PLUPi8Qj7uZ3QpsamMg8NvqI9QWv3bK974
