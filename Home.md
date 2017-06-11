@@ -104,17 +104,19 @@ Algorithms and Data structures and Interview questions
 
 
 # J2EE Basics:
+
 **Books:**
+
     1. Head first JSP servlets 
     2. JavaBrains: https://www.youtube.com/watch?v=b42CJ0r-1to&list=PLE0F6C1917A427E96
 
 **J2EE Miscellanaeous Concepts**
+
 1. Junits:https://www.youtube.com/watch?v=AN4NCnc4eZg&list=PL83C941BB0D27A6AF
 1. spring https://www.youtube.com/watch?v=GB8k2-Egfv0&index=1&list=PLC97BDEFDCDD169D7 
 1. hibernatehttps://www.youtube.com/watch?v=Yv2xctJxE-w&list=PL4AFF701184976B25
 1. struts : https://www.youtube.com/watch?v=f46WEeM8HTA&list=PLB7BB551126EDD5E0
 1. Collections: https://www.youtube.com/watch?v=rI3VkItC0eA&list=PLd3UqWTnYXOkVR3OR9UZGyEt9RFUbaTMZ
-
 1. Androind Tutorial: https://www.youtube.com/watch?v=nBD4xhH5vIE&list=PLGLfVvz_LVvSPjWpLPFEfOCbezi6vATIh
 1. Derek Bannas design patterns : https://www.youtube.com/watch?v=vNHpsC5ng_E&list=PLF206E906175C7E07
 
@@ -126,31 +128,3 @@ Algorithms and Data structures and Interview questions
 5. XML: https://www.youtube.com/watch?v=yUw-aTOwAw8
 6. JSON
 7. node.js: https://www.youtube.com/watch?v=czmulJ9NBP0&list=PLUPi8Qj7uZ3QpsamMg8NvqI9QWv3bK974
-
-
-Interview Questions:
-1. DS Interview question books: 
-2. Core java Books: 
-3. Base STARTING KNOWLEDGE PAGE: http://www.tutorialspoint.com/tutorialslibrary.htm
-4. Core java interview questions
-5. Interview puzzles
-6. Data structures interview questions
-7. OS interview questions
-8. Design interview questions
-9. Misc Interview questions specific to company
-10. http://careers.stackoverflow.com/uk/jobs?searchTerm&jobType&location&range=20&distanceUnits=Miles&offersvisasponsorship=true
-
-Servlets
-HTML
-JSP
-JSTL
-Web Based Frameworks - Struts 2.0, Springs MVC (AOP),
-Spring Data Model (Cassandra, NoSQL, MySQL, Oracle, Mongo)
-WebServices - SOAP, REST
-ORM - Hibernate
-Algo and design patterns
-Python
-Scala
-Angular JS
-Flutter
-BrainFuck
