@@ -41,7 +41,7 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Java Puzzlers : Traps, Pitfalls, And Corner Cases
 
 
-### Data Structures/Algorithms MOOCS, Books & Links:
+## Data Structures/Algorithms MOOCS, Books & Links:
 
 **Algo Concepts via MOOCS:** (Google for exact links. Available publicly)
 1. IIT DElhi Naveen Garg Lectures: https://www.youtube.com/watch?v=zWg7U0OEAoE&list=PLBF3763AF2E1C572F&spfreload=10
@@ -66,7 +66,7 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. OOdesign.com: http://www.oodesign.com/ 
 1. Highscalibility: http://highscalability.com/
 
-# Miscellaneous Concepts:
+## Miscellaneous Concepts:
 
 **Data bases:**
 1. SQL:Tutorials Point pdf 
@@ -101,7 +101,7 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Coursera - Probabilistic Graphical Models,               
 1. Coursera - Game Theory             
 
-# J2EE Basics:
+## J2EE Basics:
 
 **Books:**
 
@@ -118,7 +118,7 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Androind Tutorial: https://www.youtube.com/watch?v=nBD4xhH5vIE&list=PLGLfVvz_LVvSPjWpLPFEfOCbezi6vATIh
 1. Derek Bannas design patterns : https://www.youtube.com/watch?v=vNHpsC5ng_E&list=PLF206E906175C7E07
 
-# Web Technologies:
+## Web Technologies:
 1. HTML : w3 schools: 
 2. CSS, w3 schools
 3. Javascript 
