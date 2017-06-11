@@ -1,86 +1,106 @@
 Welcome to the Technical-Interview-Preparation wiki!
 
-Algorithms and Data structures and Interview questions(home) Coding work:
+Algorithms and Data structures and Interview questions 
 
-1. Geeks for geeks http://www.geeksforgeeks.org/
-2. Interview Bit for DS/ALGO/Coding: http://www.interviewbit.com/dashboard/#_=_  
-3. Hired in Tech (uses topcoder tutorials): http://www.hiredintech.com/plans/the-apprentice-program/ 
-4. Hacker Rank:Domains 
+## Coding and DS Questions:
+
+1. Geeks4geeks http://www.geeksforgeeks.org/
+2. Interview Bit : https://www.interviewbit.com/dashboard/
+3. Hired in Tech (uses topcoder tutorials): http://www.hiredintech.com/plans/the-apprentice-program/
+4. Topcoder Data science tutorials: https://www.topcoder.com/community/data-science/data-science-tutorials/
+5. Hacker Rank:Important Domains 
     1. Hacker Rank- Algorithms
     2. Hacker Rank-Data Structures
     3. Hacker Rank-Java Programming
     4. Hacker Rank-SQL
     5. Hacker Rank-Databases
-5. Google Interview University: https://github.com/jwasham/google-interview-university
+6. Google Interview University:(If bandwidth permits) https://github.com/jwasham/google-interview-university
 
 **Competitive programming courses:**
-1. http://web.stanford.edu/class/cs97si/
-2. https://algo.is/competitive-programming-course/
+1. Stanford Course: http://web.stanford.edu/class/cs97si/
+2. Another Course: https://algo.is/competitive-programming-course/
 
-All Theory: 
+## Theory Material: 
 
-Books On Java:(home)
+### Books On Java:
          
-Beginner:
-1. Head First Java,
-2. Jenkov Tutorials: all are awesome
-Intermediate:
-3. SCJP book by Kaithie Sierra
-4. Head first design patterns 
-5. Head first Object Oriented Design 
-6. Peeling Desin Patterns
-7. Head First Servlets and JSP
-
-Advanced:
-8. Effective Java
-9. Java Concurrency 
-10. Thinking in Java
-11. Java Performance: Charlie Hunt, Binu John
-12. Java Puzzlers : Traps, Pitfalls, And Corner Cases
+**Beginner:**
+1. Head First Java
+2. Jenkov Tutorials:(Deep tutorials for various topics) http://tutorials.jenkov.com/ 
+3. JavaRevisited:(Java interview questions) http://javarevisited.blogspot.in/ 
+4. JavaTPoint:(For quick initial J2EE knowledge) https://www.javatpoint.com/
 
 
-Data Structures/Algorithms: (Work)
-1. Algo Concepts:
-    1. IIT DElhi Naveen Garg———————3
-    2. MIT Lectures------------------------4
-    3. Stanford Lectures
-    4. Princeton Lectures
-    5. Coreman
-2. DS ALGO Questions : 
-    1. Narsimha Karumanchi
-    2. Crack the coding interview
-    3. Programming interviews exposed
-    4.  Elements of Programming Interviews
+**Intermediate:**
+1. SCJP book by Kaithie Sierra
+1. Head first design patterns 
+1. Head first Object Oriented Design 
+1. Peeling Desinn Patterns by Narsimha Karumanchi
+1. Head First Servlets and JSP
 
-System Design:
-    1. Shashank Khare Bhaiya’s Notes: https://github.com/shashank88/system_design
-    2. Interviewbit Design
-    3. Peeling Desin Patterns—————0
-    4. HiredinTech:  http://www.hiredintech.com/system-design
-    5. OOdesign.com 
-    6. highscalability.com
+**Advanced:**
+1. Effective Java
+1. Java Concurrency 
+1. Thinking in Java
+1. Java Performance: Charlie Hunt, Binu John
+1. Java Puzzlers : Traps, Pitfalls, And Corner Cases
 
-1.  Data bases:
+
+### Data Structures/Algorithms:
+
+**Algo Concepts via MOOCS:**
+1. IIT DElhi Naveen Garg Lectures
+1. MIT Lectures
+1. Stanford Lectures
+1. Princeton Lectures
+1. Coreman
+
+**DS ALGO Questions :** 
+
+1. Data Structures and Algorithms made easy by Narsimha Karumanchi
+1. Cracking the coding interview
+1. Programming interviews exposed
+1. Elements of Programming Interviews
+
+**System Design:**
+
+1. Shashank Khare's Notes: https://github.com/shashank88/system_design
+1. Interviewbit Design Section: https://www.interviewbit.com/courses/system-design/ 
+1. Peeling Design Patterns by Narsimha Karumanchi
+1. HiredinTech: http://www.hiredintech.com/system-design
+1. OOdesign.com: http://www.oodesign.com/ 
+1. Highscalibility: http://highscalability.com/
+
+**Data bases:**
     1. SQL:  Tutorials Point pdf PLSQL: Tutorials Point Pdf 
     2. Mongo DB
-2. Operating systems:
+
+**Operating systems:**
     1. https://www.udacity.com/course/introduction-to-operating-systems--ud923
     2. https://www.udacity.com/course/advanced-operating-systems--ud189
     3. Silberswartzz BOOK : http://www.tutorialspoint.com/operating_system/index.htm
-    4. Develop a strong knowledge of operating systems : Online Resources: UC Berkeley Computer Science 162      
-1. Machine learning Course:
-* Learn Artificial Intelligence            
-              Online Resources: Stanford University - Introduction               to Robotics,Natural Language Processing, Machine Learning            
-* https://www.coursera.org/learn/machine-learning/lecture/zcAuT/welcome-to-machine-learning
-*  http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/
-*  https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x       
-* https://www.udacity.com/course/intro-to-artificial-intelligence--cs271
-* Learn how to build compilers            
-              Online Resources: Coursera - Compilers   
+    4. Develop a strong knowledge of operating systems : Online Resources: UC Berkeley Computer Science 162
+      
 
-Develop logical reasoning and knowledge of discrete math            
-              Online Resources: MIT Mathematics for Computer Science, Coursera - Introduction to Logic, Coursera - Linear and Discrete Optimization, Coursera - Probabilistic Graphical Models,               Coursera - Game Theory             
+**Machine learning Course:**
 
+1. Learn Artificial Intelligence Online Resources: Stanford University - Introduction to Robotics,Natural Language Processing, Machine Learning            
+1. https://www.coursera.org/learn/machine-learning/lecture/zcAuT/welcome-to-machine-learning
+1. http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/
+1. https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x       
+1. https://www.udacity.com/course/intro-to-artificial-intelligence--cs271
+
+
+**Learn how to build compilers **           
+              
+1. Online Resources: Coursera - Compilers
+   
+**Develop logical reasoning and knowledge of discrete math ** 
+
+1. Online Resources: MIT Mathematics for Computer Science, 
+1. Coursera - Introduction to Logic, Coursera - Linear and Discrete Optimization, 
+1. Coursera - Probabilistic Graphical Models,               
+1. Coursera - Game Theory             
 
 
 **J2EE Basics:**
