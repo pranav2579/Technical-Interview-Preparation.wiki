@@ -1,6 +1,6 @@
 Welcome to the Technical-Interview-Preparation wiki!
 
-Algorithms and Data structures and Interview questions 
+# Preparation Material, Courses and Links:
 
 ## Coding and DS Questions:
 
@@ -8,7 +8,7 @@ Algorithms and Data structures and Interview questions
 2. Interview Bit : https://www.interviewbit.com/dashboard/
 3. Hired in Tech (uses topcoder tutorials): http://www.hiredintech.com/plans/the-apprentice-program/
 4. Topcoder Data science tutorials: https://www.topcoder.com/community/data-science/data-science-tutorials/
-5. Hacker Rank:Important Domains 
+5. Hacker Rank:Important Domains: https://www.hackerrank.com/dashboard
     1. Hacker Rank- Algorithms
     2. Hacker Rank-Data Structures
     3. Hacker Rank-Java Programming
@@ -44,12 +44,12 @@ Algorithms and Data structures and Interview questions
 
 ### Data Structures/Algorithms:
 
-**Algo Concepts via MOOCS:**
-1. IIT DElhi Naveen Garg Lectures
-1. MIT Lectures
-1. Stanford Lectures
+**Algo Concepts via MOOCS:** (Google for exact links. Available publicly)
+1. IIT DElhi Naveen Garg Lectures: https://www.youtube.com/watch?v=zWg7U0OEAoE&list=PLBF3763AF2E1C572F&spfreload=10
+1. MIT Lectures: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/index.htm 
+1. Stanford Lectures: 
 1. Princeton Lectures
-1. Coreman
+1. Coreman Book
 
 **DS ALGO Questions :** 
 
@@ -68,12 +68,13 @@ Algorithms and Data structures and Interview questions
 1. Highscalibility: http://highscalability.com/
 
 **Data bases:**
-1. SQL:Tutorials Point pdf PLSQL: Tutorials Point Pdf 
+1. SQL:Tutorials Point pdf 
+1. PLSQL: Tutorials Point Pdf 
 1. Mongo DB
 
 **Operating systems:**
-1. https://www.udacity.com/course/introduction-to-operating-systems--ud923
-1. https://www.udacity.com/course/advanced-operating-systems--ud189
+1. Udacity Course: https://www.udacity.com/course/introduction-to-operating-systems--ud923
+1. Udacity Course 2: https://www.udacity.com/course/advanced-operating-systems--ud189
 1. Silberswartzz BOOK : http://www.tutorialspoint.com/operating_system/index.htm
 1. Develop a strong knowledge of operating systems : Online Resources: UC Berkeley Computer Science 162
       
@@ -83,9 +84,9 @@ Algorithms and Data structures and Interview questions
 1. Stanford University - Introduction to Robotics: https://see.stanford.edu/Course/CS223A
 1. Natural Language Processing: http://web.stanford.edu/class/cs224n/
 1. Machine Learning: https://www.coursera.org/learn/machine-learning/lecture/zcAuT/welcome-to-machine-learning          
-1. http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/
-1. https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x       
-1. https://www.udacity.com/course/intro-to-artificial-intelligence--cs271
+1. MIT Course: http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/
+1. UC Berkeley: https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x       
+1. Udacity: https://www.udacity.com/course/intro-to-artificial-intelligence--cs271
 
 **Competitive programming courses:**
 1. Stanford Course: http://web.stanford.edu/class/cs97si/
@@ -113,9 +114,9 @@ Algorithms and Data structures and Interview questions
 **J2EE Miscellaneous Concepts**
 
 1. Junits:https://www.youtube.com/watch?v=AN4NCnc4eZg&list=PL83C941BB0D27A6AF
-1. spring https://www.youtube.com/watch?v=GB8k2-Egfv0&index=1&list=PLC97BDEFDCDD169D7 
-1. hibernatehttps://www.youtube.com/watch?v=Yv2xctJxE-w&list=PL4AFF701184976B25
-1. struts : https://www.youtube.com/watch?v=f46WEeM8HTA&list=PLB7BB551126EDD5E0
+1. Spring https://www.youtube.com/watch?v=GB8k2-Egfv0&index=1&list=PLC97BDEFDCDD169D7 
+1. Hibernatehttps://www.youtube.com/watch?v=Yv2xctJxE-w&list=PL4AFF701184976B25
+1. Struts : https://www.youtube.com/watch?v=f46WEeM8HTA&list=PLB7BB551126EDD5E0
 1. Collections: https://www.youtube.com/watch?v=rI3VkItC0eA&list=PLd3UqWTnYXOkVR3OR9UZGyEt9RFUbaTMZ
 1. Androind Tutorial: https://www.youtube.com/watch?v=nBD4xhH5vIE&list=PLGLfVvz_LVvSPjWpLPFEfOCbezi6vATIh
 1. Derek Bannas design patterns : https://www.youtube.com/watch?v=vNHpsC5ng_E&list=PLF206E906175C7E07
