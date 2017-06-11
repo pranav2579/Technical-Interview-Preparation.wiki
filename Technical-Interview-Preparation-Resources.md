@@ -1,4 +1,4 @@
-Welcome to the Technical-Interview-Preparation wiki!
+Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page for the list of resources, books and MOOCS which are useful for technical interview preparation for top companies. 
 
 # Preparation Material, Courses and Links:
 
