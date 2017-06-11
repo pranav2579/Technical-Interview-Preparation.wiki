@@ -72,15 +72,15 @@ Welcome to the Technical-Interview-Preparation wiki!
 ## Miscellaneous Concepts:
 
 **Data bases:**
-1. SQL:Tutorials Point pdf 
-1. PLSQL: Tutorials Point Pdf 
+1. SQL: https://www.tutorialspoint.com/sql/
+1. PLSQL: https://www.tutorialspoint.com/plsql/
 1. Mongo DB: https://www.tutorialspoint.com/mongodb/
 
 **Operating systems:**
 1. Udacity Course: https://www.udacity.com/course/introduction-to-operating-systems--ud923
 1. Udacity Course 2: https://www.udacity.com/course/advanced-operating-systems--ud189
 1. Silberswartzz BOOK : http://www.tutorialspoint.com/operating_system/index.htm
-1. Develop a strong knowledge of operating systems : Online Resources: UC Berkeley Computer Science 162
+1. UC Berkeley Computer Science 162: https://inst.eecs.berkeley.edu/~cs162/sp15/
       
 **Machine learning Course:**
 
@@ -130,8 +130,8 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Free Code Camp: https://www.freecodecamp.com/
 
 Topics to prepare: 
-1. HTML : w3 schools: 
-1. CSS, w3 schools
-1. Javascript 
+1. HTML : w3 schools, Codeacademy
+1. CSS, w3 schools, Codeacademy
+1. Javascript: Codeacademy 
 1. Angular JS
 1. node.js: https://www.youtube.com/watch?v=czmulJ9NBP0&list=PLUPi8Qj7uZ3QpsamMg8NvqI9QWv3bK974
