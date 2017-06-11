@@ -16,10 +16,6 @@ Algorithms and Data structures and Interview questions
     5. Hacker Rank-Databases
 6. Google Interview University:(If bandwidth permits) https://github.com/jwasham/google-interview-university
 
-**Competitive programming courses:**
-1. Stanford Course: http://web.stanford.edu/class/cs97si/
-2. Another Course: https://algo.is/competitive-programming-course/
-
 ## Theory Material: 
 
 ### Books On Java:
@@ -84,20 +80,24 @@ Algorithms and Data structures and Interview questions
 
 **Machine learning Course:**
 
-1. Learn Artificial Intelligence Online Resources: Stanford University - Introduction to Robotics,Natural Language Processing, Machine Learning            
-1. https://www.coursera.org/learn/machine-learning/lecture/zcAuT/welcome-to-machine-learning
+1. Stanford University - Introduction to Robotics: https://see.stanford.edu/Course/CS223A
+1. Natural Language Processing: http://web.stanford.edu/class/cs224n/
+1. Machine Learning: https://www.coursera.org/learn/machine-learning/lecture/zcAuT/welcome-to-machine-learning          
 1. http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/
 1. https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x       
 1. https://www.udacity.com/course/intro-to-artificial-intelligence--cs271
 
+**Competitive programming courses:**
+1. Stanford Course: http://web.stanford.edu/class/cs97si/
+2. Another Course: https://algo.is/competitive-programming-course/
 
 **Learn how to build compilers**          
               
-1. Online Resources: Coursera - Compilers
+1. Coursera - Compilers:http://www.coursera.org/course/compilers
    
 **Develop logical reasoning and knowledge of discrete math**
 
-1. Online Resources: MIT Mathematics for Computer Science, 
+1. Online Resources: MIT Mathematics for Computer Science: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/index.htm
 1. Coursera - Introduction to Logic, Coursera - Linear and Discrete Optimization, 
 1. Coursera - Probabilistic Graphical Models,               
 1. Coursera - Game Theory             
@@ -110,7 +110,7 @@ Algorithms and Data structures and Interview questions
     1. Head first JSP servlets 
     2. JavaBrains: https://www.youtube.com/watch?v=b42CJ0r-1to&list=PLE0F6C1917A427E96
 
-**J2EE Miscellanaeous Concepts**
+**J2EE Miscellaneous Concepts**
 
 1. Junits:https://www.youtube.com/watch?v=AN4NCnc4eZg&list=PL83C941BB0D27A6AF
 1. spring https://www.youtube.com/watch?v=GB8k2-Egfv0&index=1&list=PLC97BDEFDCDD169D7 
