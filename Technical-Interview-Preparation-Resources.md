@@ -9,11 +9,13 @@ Welcome to the Technical-Interview-Preparation wiki!
 3. Hired in Tech (uses topcoder tutorials): http://www.hiredintech.com/plans/the-apprentice-program/
 4. Topcoder Data science tutorials: https://www.topcoder.com/community/data-science/data-science-tutorials/
 5. Hacker Rank:Important Domains: https://www.hackerrank.com/dashboard
-* Hacker Rank- Algorithms
-* Hacker Rank-Data Structures
-* Hacker Rank-Java Programming
-* Hacker Rank-SQL
-* Hacker Rank-Databases
+
+1. Hacker Rank- Algorithms
+1. Hacker Rank-Data Structures
+1. Hacker Rank-Java Programming
+1. Hacker Rank-SQL
+1. Hacker Rank-Databases
+
 6. Google Interview University:(If bandwidth permits) https://github.com/jwasham/google-interview-university
 
 ## Theory Material: 
@@ -28,9 +30,9 @@ Welcome to the Technical-Interview-Preparation wiki!
 
 **Intermediate:**
 1. SCJP book by Kaithie Sierra
-1. Head first design patterns 
+1. Head first Design Patterns 
 1. Head first Object Oriented Design 
-1. Peeling Desinn Patterns by Narsimha Karumanchi
+1. Peeling Design Patterns by Narsimha Karumanchi
 1. Head First Servlets and JSP
 
 **Advanced:**
@@ -41,20 +43,20 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Java Puzzlers : Traps, Pitfalls, And Corner Cases
 
 
-## Data Structures/Algorithms MOOCS, Books & Links:
+## Data Structures & Algorithms MOOCS, Books & Links:
 
 **Algo Concepts via MOOCS:** (Google for exact links. Available publicly)
 1. IIT DElhi Naveen Garg Lectures: https://www.youtube.com/watch?v=zWg7U0OEAoE&list=PLBF3763AF2E1C572F&spfreload=10
 1. MIT Lectures: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/index.htm 
 1. Stanford Lectures: 
-1. Princeton Lectures
+1. Princeton Lectures:
 1. Coreman Book: https://www.quora.com/What-should-I-know-from-CLRS-3rd-edition-book-if-my-aim-is-to-get-into-Google/answer/Jimmy-Saade?srid=TAJ1&share=1
 1. How to prepare: https://www.quora.com/Career-Advice-How-can-I-get-a-job-at-Facebook-or-Google-in-6-months
 
 **DS ALGO Questions :** 
 
 1. Data Structures and Algorithms made easy by Narsimha Karumanchi
-1. Cracking the coding interview
+1. Cracking the coding interview by Gayle Laakmann
 1. Programming interviews exposed
 1. Elements of Programming Interviews
 
@@ -84,9 +86,10 @@ Welcome to the Technical-Interview-Preparation wiki!
       
 **Machine learning Course:**
 
-1. Stanford University - Introduction to Robotics: https://see.stanford.edu/Course/CS223A
-1. Natural Language Processing: http://web.stanford.edu/class/cs224n/
-1. Machine Learning: https://www.coursera.org/learn/machine-learning/lecture/zcAuT/welcome-to-machine-learning          
+1. Stanford University - Introduction to Robotics: https://see.stanford.edu/Course/CS223A 
+1. Stanford University - Natural Language Processing: http://web.stanford.edu/class/cs224n/
+1. Stanford University - Machine Learning: https://see.stanford.edu/Course/CS229
+1. Coursera: https://www.coursera.org/learn/machine-learning/lecture/zcAuT/welcome-to-machine-learning          
 1. MIT Course: http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/
 1. UC Berkeley: https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x       
 1. Udacity: https://www.udacity.com/course/intro-to-artificial-intelligence--cs271
@@ -100,16 +103,16 @@ Welcome to the Technical-Interview-Preparation wiki!
    
 **Develop logical reasoning and knowledge of discrete math**
 1. Online Resources: MIT Mathematics for Computer Science: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/index.htm
-1. Coursera - Introduction to Logic, Coursera - Linear and Discrete Optimization, 
-1. Coursera - Probabilistic Graphical Models,               
-1. Coursera - Game Theory             
+1. Coursera - Introduction to Logic: https://www.coursera.org/learn/logic-introduction  
+1. Coursera - Linear and Discrete Optimization: https://www.coursera.org/learn/discrete-optimization 
+1. Coursera - Probabilistic Graphical Models: https://www.coursera.org/specializations/probabilistic-graphical-models            
+1. Coursera - Game Theory: https://www.coursera.org/learn/game-theory-1             
 
 ## J2EE Basics:
 
 **Books:**
 
     1. Head first JSP servlets 
-    2. JavaBrains: https://www.youtube.com/watch?v=b42CJ0r-1to&list=PLE0F6C1917A427E96
 
 **J2EE Miscellaneous Concepts**
 
@@ -120,11 +123,12 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Collections: https://www.youtube.com/watch?v=rI3VkItC0eA&list=PLd3UqWTnYXOkVR3OR9UZGyEt9RFUbaTMZ
 1. Androind Tutorial: https://www.youtube.com/watch?v=nBD4xhH5vIE&list=PLGLfVvz_LVvSPjWpLPFEfOCbezi6vATIh
 1. Derek Bannas design patterns : https://www.youtube.com/watch?v=vNHpsC5ng_E&list=PLF206E906175C7E07
+1. JavaBrains: https://www.youtube.com/watch?v=b42CJ0r-1to&list=PLE0F6C1917A427E96
 
 ## Web Technologies:
 
 **Resources:**
-1. CodeAcademy: https://www.codecademy.com/learn
+1. Codecademy: https://www.codecademy.com/learn
 1. Free Code Camp: https://www.freecodecamp.com/
 
 Topics to prepare: 
