@@ -48,7 +48,8 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. MIT Lectures: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/index.htm 
 1. Stanford Lectures: 
 1. Princeton Lectures
-1. Coreman Book
+1. Coreman Book: https://www.quora.com/What-should-I-know-from-CLRS-3rd-edition-book-if-my-aim-is-to-get-into-Google/answer/Jimmy-Saade?srid=TAJ1&share=1
+1. How to prepare: https://www.quora.com/Career-Advice-How-can-I-get-a-job-at-Facebook-or-Google-in-6-months
 
 **DS ALGO Questions :** 
 
@@ -60,18 +61,20 @@ Welcome to the Technical-Interview-Preparation wiki!
 **System Design:**
 
 1. Shashank Khare's Notes: https://github.com/shashank88/system_design
+1. Check Notes: https://github.com/checkcheckzz/system-design-interview
 1. Interviewbit Design Section: https://www.interviewbit.com/courses/system-design/ 
 1. Peeling Design Patterns by Narsimha Karumanchi
 1. HiredinTech: http://www.hiredintech.com/system-design
 1. OOdesign.com: http://www.oodesign.com/ 
 1. Highscalibility: http://highscalability.com/
 
+
 ## Miscellaneous Concepts:
 
 **Data bases:**
 1. SQL:Tutorials Point pdf 
 1. PLSQL: Tutorials Point Pdf 
-1. Mongo DB:
+1. Mongo DB: https://www.tutorialspoint.com/mongodb/
 
 **Operating systems:**
 1. Udacity Course: https://www.udacity.com/course/introduction-to-operating-systems--ud923
@@ -119,10 +122,19 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Derek Bannas design patterns : https://www.youtube.com/watch?v=vNHpsC5ng_E&list=PLF206E906175C7E07
 
 ## Web Technologies:
+
+**Resources:**
+CodeAcademy: https://www.codecademy.com/learn
+Free Code Camp: https://www.freecodecamp.com/
+
+
+
+
+
 1. HTML : w3 schools: 
-2. CSS, w3 schools
-3. Javascript 
-4. Egghead.io for angular JS
-5. XML: https://www.youtube.com/watch?v=yUw-aTOwAw8
-6. JSON
-7. node.js: https://www.youtube.com/watch?v=czmulJ9NBP0&list=PLUPi8Qj7uZ3QpsamMg8NvqI9QWv3bK974
+1. CSS, w3 schools
+1. Javascript 
+1. Egghead.io for angular JS
+1. XML: https://www.youtube.com/watch?v=yUw-aTOwAw8
+1. JSON
+1. node.js: https://www.youtube.com/watch?v=czmulJ9NBP0&list=PLUPi8Qj7uZ3QpsamMg8NvqI9QWv3bK974
