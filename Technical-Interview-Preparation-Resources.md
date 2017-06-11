@@ -124,17 +124,12 @@ Welcome to the Technical-Interview-Preparation wiki!
 ## Web Technologies:
 
 **Resources:**
-CodeAcademy: https://www.codecademy.com/learn
-Free Code Camp: https://www.freecodecamp.com/
+1. CodeAcademy: https://www.codecademy.com/learn
+1. Free Code Camp: https://www.freecodecamp.com/
 
-
-
-
-
+Topics to prepare: 
 1. HTML : w3 schools: 
 1. CSS, w3 schools
 1. Javascript 
-1. Egghead.io for angular JS
-1. XML: https://www.youtube.com/watch?v=yUw-aTOwAw8
-1. JSON
+1. Angular JS
 1. node.js: https://www.youtube.com/watch?v=czmulJ9NBP0&list=PLUPi8Qj7uZ3QpsamMg8NvqI9QWv3bK974
