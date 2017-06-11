@@ -9,11 +9,11 @@ Welcome to the Technical-Interview-Preparation wiki!
 3. Hired in Tech (uses topcoder tutorials): http://www.hiredintech.com/plans/the-apprentice-program/
 4. Topcoder Data science tutorials: https://www.topcoder.com/community/data-science/data-science-tutorials/
 5. Hacker Rank:Important Domains: https://www.hackerrank.com/dashboard
-1. Hacker Rank- Algorithms
-1. Hacker Rank-Data Structures
-1. Hacker Rank-Java Programming
-1. Hacker Rank-SQL
-1. Hacker Rank-Databases
+* Hacker Rank- Algorithms
+* Hacker Rank-Data Structures
+* Hacker Rank-Java Programming
+* Hacker Rank-SQL
+* Hacker Rank-Databases
 6. Google Interview University:(If bandwidth permits) https://github.com/jwasham/google-interview-university
 
 ## Theory Material: 
