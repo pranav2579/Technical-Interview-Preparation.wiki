@@ -9,23 +9,22 @@ Welcome to the Technical-Interview-Preparation wiki!
 3. Hired in Tech (uses topcoder tutorials): http://www.hiredintech.com/plans/the-apprentice-program/
 4. Topcoder Data science tutorials: https://www.topcoder.com/community/data-science/data-science-tutorials/
 5. Hacker Rank:Important Domains: https://www.hackerrank.com/dashboard
-    1. Hacker Rank- Algorithms
-    2. Hacker Rank-Data Structures
-    3. Hacker Rank-Java Programming
-    4. Hacker Rank-SQL
-    5. Hacker Rank-Databases
+* Hacker Rank- Algorithms
+* Hacker Rank-Data Structures
+* Hacker Rank-Java Programming
+* Hacker Rank-SQL
+* Hacker Rank-Databases
 6. Google Interview University:(If bandwidth permits) https://github.com/jwasham/google-interview-university
 
 ## Theory Material: 
 
-### Books On Java:
+### Books On Java, Design and Advanced concepts:
          
 **Beginner:**
 1. Head First Java
 2. Jenkov Tutorials:(Deep tutorials for various topics) http://tutorials.jenkov.com/ 
 3. JavaRevisited:(Java interview questions) http://javarevisited.blogspot.in/ 
 4. JavaTPoint:(For quick initial J2EE knowledge) https://www.javatpoint.com/
-
 
 **Intermediate:**
 1. SCJP book by Kaithie Sierra
@@ -42,7 +41,7 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Java Puzzlers : Traps, Pitfalls, And Corner Cases
 
 
-### Data Structures/Algorithms:
+### Data Structures/Algorithms MOOCS, Books & Links:
 
 **Algo Concepts via MOOCS:** (Google for exact links. Available publicly)
 1. IIT DElhi Naveen Garg Lectures: https://www.youtube.com/watch?v=zWg7U0OEAoE&list=PLBF3763AF2E1C572F&spfreload=10
@@ -67,10 +66,12 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. OOdesign.com: http://www.oodesign.com/ 
 1. Highscalibility: http://highscalability.com/
 
+# Miscellaneous Concepts:
+
 **Data bases:**
 1. SQL:Tutorials Point pdf 
 1. PLSQL: Tutorials Point Pdf 
-1. Mongo DB
+1. Mongo DB:
 
 **Operating systems:**
 1. Udacity Course: https://www.udacity.com/course/introduction-to-operating-systems--ud923
@@ -78,7 +79,6 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Silberswartzz BOOK : http://www.tutorialspoint.com/operating_system/index.htm
 1. Develop a strong knowledge of operating systems : Online Resources: UC Berkeley Computer Science 162
       
-
 **Machine learning Course:**
 
 1. Stanford University - Introduction to Robotics: https://see.stanford.edu/Course/CS223A
@@ -92,17 +92,14 @@ Welcome to the Technical-Interview-Preparation wiki!
 1. Stanford Course: http://web.stanford.edu/class/cs97si/
 2. Another Course: https://algo.is/competitive-programming-course/
 
-**Learn how to build compilers**          
-              
+**Learn how to build compilers**                        
 1. Coursera - Compilers:http://www.coursera.org/course/compilers
    
 **Develop logical reasoning and knowledge of discrete math**
-
 1. Online Resources: MIT Mathematics for Computer Science: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/index.htm
 1. Coursera - Introduction to Logic, Coursera - Linear and Discrete Optimization, 
 1. Coursera - Probabilistic Graphical Models,               
 1. Coursera - Game Theory             
-
 
 # J2EE Basics:
 
