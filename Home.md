@@ -72,14 +72,14 @@ Algorithms and Data structures and Interview questions
 1. Highscalibility: http://highscalability.com/
 
 **Data bases:**
-    1. SQL:  Tutorials Point pdf PLSQL: Tutorials Point Pdf 
-    2. Mongo DB
+1. SQL:Tutorials Point pdf PLSQL: Tutorials Point Pdf 
+1. Mongo DB
 
 **Operating systems:**
-    1. https://www.udacity.com/course/introduction-to-operating-systems--ud923
-    2. https://www.udacity.com/course/advanced-operating-systems--ud189
-    3. Silberswartzz BOOK : http://www.tutorialspoint.com/operating_system/index.htm
-    4. Develop a strong knowledge of operating systems : Online Resources: UC Berkeley Computer Science 162
+1. https://www.udacity.com/course/introduction-to-operating-systems--ud923
+1. https://www.udacity.com/course/advanced-operating-systems--ud189
+1. Silberswartzz BOOK : http://www.tutorialspoint.com/operating_system/index.htm
+1. Develop a strong knowledge of operating systems : Online Resources: UC Berkeley Computer Science 162
       
 
 **Machine learning Course:**
@@ -91,11 +91,11 @@ Algorithms and Data structures and Interview questions
 1. https://www.udacity.com/course/intro-to-artificial-intelligence--cs271
 
 
-**Learn how to build compilers **           
+**Learn how to build compilers**          
               
 1. Online Resources: Coursera - Compilers
    
-**Develop logical reasoning and knowledge of discrete math ** 
+**Develop logical reasoning and knowledge of discrete math**
 
 1. Online Resources: MIT Mathematics for Computer Science, 
 1. Coursera - Introduction to Logic, Coursera - Linear and Discrete Optimization, 
@@ -103,19 +103,22 @@ Algorithms and Data structures and Interview questions
 1. Coursera - Game Theory             
 
 
-**J2EE Basics:**
-    1. Head first JSP servlets: Done from Javabrains
+# J2EE Basics:
+**Books:**
+    1. Head first JSP servlets 
     2. JavaBrains: https://www.youtube.com/watch?v=b42CJ0r-1to&list=PLE0F6C1917A427E96
-1. Java Miscellanaeous Concepts:
-    1. junits:https://www.youtube.com/watch?v=AN4NCnc4eZg&list=PL83C941BB0D27A6AF
-    2. spring https://www.youtube.com/watch?v=GB8k2-Egfv0&index=1&list=PLC97BDEFDCDD169D7 
-    3. hibernatehttps://www.youtube.com/watch?v=Yv2xctJxE-w&list=PL4AFF701184976B25
-    4. struts : https://www.youtube.com/watch?v=f46WEeM8HTA&list=PLB7BB551126EDD5E0
-    5. Collections: https://www.youtube.com/watch?v=rI3VkItC0eA&list=PLd3UqWTnYXOkVR3OR9UZGyEt9RFUbaTMZ
-2. Androind Tutorial: https://www.youtube.com/watch?v=nBD4xhH5vIE&list=PLGLfVvz_LVvSPjWpLPFEfOCbezi6vATIh
-3. Derek Bannas design patterns : https://www.youtube.com/watch?v=vNHpsC5ng_E&list=PLF206E906175C7E07
 
-Web Technologies:
+**J2EE Miscellanaeous Concepts**
+1. Junits:https://www.youtube.com/watch?v=AN4NCnc4eZg&list=PL83C941BB0D27A6AF
+1. spring https://www.youtube.com/watch?v=GB8k2-Egfv0&index=1&list=PLC97BDEFDCDD169D7 
+1. hibernatehttps://www.youtube.com/watch?v=Yv2xctJxE-w&list=PL4AFF701184976B25
+1. struts : https://www.youtube.com/watch?v=f46WEeM8HTA&list=PLB7BB551126EDD5E0
+1. Collections: https://www.youtube.com/watch?v=rI3VkItC0eA&list=PLd3UqWTnYXOkVR3OR9UZGyEt9RFUbaTMZ
+
+1. Androind Tutorial: https://www.youtube.com/watch?v=nBD4xhH5vIE&list=PLGLfVvz_LVvSPjWpLPFEfOCbezi6vATIh
+1. Derek Bannas design patterns : https://www.youtube.com/watch?v=vNHpsC5ng_E&list=PLF206E906175C7E07
+
+# Web Technologies:
 1. HTML : w3 schools: 
 2. CSS, w3 schools
 3. Javascript 
@@ -136,30 +139,6 @@ Interview Questions:
 8. Design interview questions
 9. Misc Interview questions specific to company
 10. http://careers.stackoverflow.com/uk/jobs?searchTerm&jobType&location&range=20&distanceUnits=Miles&offersvisasponsorship=true
-Servlets
-HTML
-JSP
-JSTL
-Web Based Frameworks - Struts 2.0, Springs MVC (AOP),
-Spring Data Model (Cassandra, NoSQL, MySQL, Oracle, Mongo)
-WebServices - SOAP, REST
-ORM - Hibernate
-Algo and design patterns
-
-Python
-Scala
-Angular JS
-
-Flutter
-
-BrainFuck
-
-
-30 day sitting for 50 minutes sessions challenge at work and at home
-30 day meditation challenge
-30 day no negative thoughts/no complaints challenge
-30 day 0 expectations challenge
-30 days abs challenge
 
 Servlets
 HTML
@@ -169,11 +148,9 @@ Web Based Frameworks - Struts 2.0, Springs MVC (AOP),
 Spring Data Model (Cassandra, NoSQL, MySQL, Oracle, Mongo)
 WebServices - SOAP, REST
 ORM - Hibernate
-
 Algo and design patterns
 Python
 Scala
 Angular JS
 Flutter
 BrainFuck
-
