@@ -50,6 +50,7 @@ Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page
 1. Princeton Lectures:
 1. Coreman Book: https://www.quora.com/What-should-I-know-from-CLRS-3rd-edition-book-if-my-aim-is-to-get-into-Google/answer/Jimmy-Saade?srid=TAJ1&share=1
 1. How to prepare: https://www.quora.com/Career-Advice-How-can-I-get-a-job-at-Facebook-or-Google-in-6-months
+1. Exhaustive list of Moocs: https://github.com/prakhar1989/awesome-courses
 
 **DS ALGO Questions :** 
 
@@ -74,7 +75,7 @@ Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page
 **Data bases:**
 1. SQL: https://www.tutorialspoint.com/sql/
 1. PLSQL: https://www.tutorialspoint.com/plsql/
-1. Mongo DB: https://www.tutorialspoint.com/mongodb/
+1. Mongo DB: https://university.mongodb.com/
 
 **Operating systems:**
 1. Udacity Course: https://www.udacity.com/course/introduction-to-operating-systems--ud923
