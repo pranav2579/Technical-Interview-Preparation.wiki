@@ -81,9 +81,9 @@ Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page
 1. Mongo DB: https://university.mongodb.com/
 
 **Operating systems:**
-1. Udacity Course: https://www.udacity.com/course/introduction-to-operating-systems--ud923
-1. Udacity Course 2: https://www.udacity.com/course/advanced-operating-systems--ud189
-1. Silberswartzz BOOK : http://www.tutorialspoint.com/operating_system/index.htm
+1. Udacity Course: https://goo.gl/XHYpZI
+1. Udacity Course 2: https://goo.gl/C10INf
+1. Silberswartzz BOOK : https://goo.gl/KS4WPu
 1. UC Berkeley Computer Science 162: https://inst.eecs.berkeley.edu/~cs162/sp15/
       
 **Machine learning Course:**
