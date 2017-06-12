@@ -44,15 +44,15 @@ Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page
 ## Data Structures & Algorithms MOOCS, Books & Links:
 
 **Algo Concepts via MOOCS:** (Google for exact links. Available publicly)
-1. IIT DElhi Naveen Garg Lectures: https://www.youtube.com/watch?v=zWg7U0OEAoE&list=PLBF3763AF2E1C572F&spfreload=10
-1. MIT Lectures Part 1: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/
-1. MIT Lectures Part 2:https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-851-advanced-data-structures-spring-2012/
+1. IIT DElhi Naveen Garg Lectures: https://goo.gl/GZ4lV0
+1. MIT Lectures Part 1: https://goo.gl/VCjfvY
+1. MIT Lectures Part 2:https://goo.gl/0O7nG3
 1. Stanford Lectures Part 1: http://online.stanford.edu/course/algorithms-design-and-analysis-part-1
 1. Stanford Lectures Part 2: http://online.stanford.edu/course/algorithms-design-and-analysis-part-2
 1. Princeton Lectures Part 1: https://online.princeton.edu/course/algorithms-part-i
 1. Princeton Lectures Part 2: https://online.princeton.edu/course/algorithms-part-ii
-1. Coreman Book: https://www.quora.com/What-should-I-know-from-CLRS-3rd-edition-book-if-my-aim-is-to-get-into-Google/answer/Jimmy-Saade?srid=TAJ1&share=1
-1. How to prepare: https://www.quora.com/Career-Advice-How-can-I-get-a-job-at-Facebook-or-Google-in-6-months
+1. Coreman Book: https://goo.gl/DwyE8S
+1. How to prepare: https://goo.gl/i1j7cK
 1. Exhaustive list of Good MOOCS for CS: https://github.com/prakhar1989/awesome-courses
 
 **DS ALGO Questions :** 
@@ -92,7 +92,7 @@ Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page
 1. Stanford University - Natural Language Processing: http://web.stanford.edu/class/cs224n/
 1. Stanford University - Machine Learning: https://see.stanford.edu/Course/CS229
 1. Coursera: https://www.coursera.org/learn/machine-learning/lecture/zcAuT/welcome-to-machine-learning          
-1. MIT Course: http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/
+1. MIT Course: https://goo.gl/b97qa1
 1. UC Berkeley: https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x       
 1. Udacity: https://www.udacity.com/course/intro-to-artificial-intelligence--cs271
 
@@ -104,7 +104,7 @@ Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page
 1. Coursera - Compilers:http://www.coursera.org/course/compilers
    
 **Develop logical reasoning and knowledge of discrete math**
-1. Online Resources: MIT Mathematics for Computer Science: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/index.htm
+1. Online Resources: MIT Mathematics for Computer Science: https://goo.gl/ykpz0i
 1. Coursera - Introduction to Logic: https://www.coursera.org/learn/logic-introduction  
 1. Coursera - Linear and Discrete Optimization: https://www.coursera.org/learn/discrete-optimization 
 1. Coursera - Probabilistic Graphical Models: https://www.coursera.org/specializations/probabilistic-graphical-models            
