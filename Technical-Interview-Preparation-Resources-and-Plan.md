@@ -47,10 +47,10 @@ Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page
 1. IIT DElhi Naveen Garg Lectures: https://goo.gl/GZ4lV0
 1. MIT Lectures Part 1: https://goo.gl/VCjfvY
 1. MIT Lectures Part 2:https://goo.gl/0O7nG3
-1. Stanford Lectures Part 1: http://online.stanford.edu/course/algorithms-design-and-analysis-part-1
-1. Stanford Lectures Part 2: http://online.stanford.edu/course/algorithms-design-and-analysis-part-2
-1. Princeton Lectures Part 1: https://online.princeton.edu/course/algorithms-part-i
-1. Princeton Lectures Part 2: https://online.princeton.edu/course/algorithms-part-ii
+1. Stanford Lectures Part 1: https://goo.gl/ToZ0kB
+1. Stanford Lectures Part 2: https://goo.gl/43iLRw
+1. Princeton Lectures Part 1: https://goo.gl/cGxR1o
+1. Princeton Lectures Part 2: https://goo.gl/jSGbIP
 1. Coreman Book: https://goo.gl/DwyE8S
 1. How to prepare: https://goo.gl/i1j7cK
 1. Exhaustive list of Good MOOCS for CS: https://github.com/prakhar1989/awesome-courses
