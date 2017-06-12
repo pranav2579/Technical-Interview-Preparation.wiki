@@ -118,15 +118,14 @@ Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page
 
 **J2EE Miscellaneous Concepts**
 
-1. Junits:https://www.youtube.com/watch?v=AN4NCnc4eZg&list=PL83C941BB0D27A6AF
-1. Spring https://www.youtube.com/watch?v=GB8k2-Egfv0&index=1&list=PLC97BDEFDCDD169D7 
-1. Hibernatehttps://www.youtube.com/watch?v=Yv2xctJxE-w&list=PL4AFF701184976B25
-1. Struts : https://www.youtube.com/watch?v=f46WEeM8HTA&list=PLB7BB551126EDD5E0
-1. Collections: https://www.youtube.com/watch?v=rI3VkItC0eA&list=PLd3UqWTnYXOkVR3OR9UZGyEt9RFUbaTMZ
-1. Androind Tutorial: https://www.youtube.com/watch?v=nBD4xhH5vIE&list=PLGLfVvz_LVvSPjWpLPFEfOCbezi6vATIh
-1. Derek Bannas design patterns : https://www.youtube.com/watch?v=vNHpsC5ng_E&list=PLF206E906175C7E07
-1. JavaBrains: https://www.youtube.com/watch?v=b42CJ0r-1to&list=PLE0F6C1917A427E96
-
+1. Spring: https://goo.gl/PBua5b 
+1. Hibernate: https://goo.gl/LeS03s
+1. Struts : https://goo.gl/cr2IDo
+1. Collections: https://goo.gl/jtQoJU
+1. Junits: https://goo.gl/JwIY6o
+1. Androind Tutorial: https://goo.gl/qRCTcn
+1. Derek Bannas design patterns : https://goo.gl/71RRZi
+1. JavaBrains: https://goo.gl/Omwy8M
 ## Web Technologies:
 
 **Resources:**
