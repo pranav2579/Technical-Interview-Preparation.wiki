@@ -45,12 +45,15 @@ Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page
 
 **Algo Concepts via MOOCS:** (Google for exact links. Available publicly)
 1. IIT DElhi Naveen Garg Lectures: https://www.youtube.com/watch?v=zWg7U0OEAoE&list=PLBF3763AF2E1C572F&spfreload=10
-1. MIT Lectures: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/index.htm 
-1. Stanford Lectures: 
-1. Princeton Lectures:
+1. MIT Lectures Part 1: https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/
+1. MIT Lectures Part 2:https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-851-advanced-data-structures-spring-2012/
+1. Stanford Lectures Part 1: http://online.stanford.edu/course/algorithms-design-and-analysis-part-1
+1. Stanford Lectures Part 2: http://online.stanford.edu/course/algorithms-design-and-analysis-part-2
+1. Princeton Lectures Part 1: https://online.princeton.edu/course/algorithms-part-i
+1. Princeton Lectures Part 2: https://online.princeton.edu/course/algorithms-part-ii
 1. Coreman Book: https://www.quora.com/What-should-I-know-from-CLRS-3rd-edition-book-if-my-aim-is-to-get-into-Google/answer/Jimmy-Saade?srid=TAJ1&share=1
 1. How to prepare: https://www.quora.com/Career-Advice-How-can-I-get-a-job-at-Facebook-or-Google-in-6-months
-1. Exhaustive list of Moocs: https://github.com/prakhar1989/awesome-courses
+1. Exhaustive list of Good MOOCS for CS: https://github.com/prakhar1989/awesome-courses
 
 **DS ALGO Questions :** 
 
