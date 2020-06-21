@@ -1,10 +1,10 @@
-# Data Structures & Algorithms Book:
+## Data Structures & Algorithms Book:
 1. The Algorithm Design Manual http://mimoza.marmara.edu.tr/~msakalli/cse706_12/SkienaTheAlgorithmDesignManual.pdf (YouTube lectures available too) (1 month)
 2. Solutions: http://www.algorist.com/algowiki/index.php/The_Algorithms_Design_Manual_(Second_Edition)
 
 
 
-# Interview Questions:
+## Interview Questions:
 1. Data structures and algorithms made easy in java - Some theory and questions (20 days)
 2. Elements of programming interview in Java - Questions (15 days) 
 3. Cracking the coding interview -  Questions (15 days)
