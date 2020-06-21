@@ -1,6 +1,7 @@
 ## Data Structures & Algorithms Book:
-1. The Algorithm Design Manual http://mimoza.marmara.edu.tr/~msakalli/cse706_12/SkienaTheAlgorithmDesignManual.pdf (YouTube lectures available too) (1 month)
-2. Solutions: http://www.algorist.com/algowiki/index.php/The_Algorithms_Design_Manual_(Second_Edition)
+1. The Algorithm Design Manual http://mimoza.marmara.edu.tr/~msakalli/cse706_12/SkienaTheAlgorithmDesignManual.pdf 
+2. (YouTube lectures available too) https://www.youtube.com/playlist?list=PLdWP0vILtbJm65uofYypM_lxU9A2Ey7ow (1 month)
+3. Solutions: http://www.algorist.com/algowiki/index.php/The_Algorithms_Design_Manual_(Second_Edition)
 
 
 
