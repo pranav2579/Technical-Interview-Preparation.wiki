@@ -47,7 +47,7 @@
 	3. https://www.udemy.com/course/java-the-complete-java-developer-course/
 
 
-Preparation Guiding Articles:
+## Preparation Guiding Articles:
 1. https://github.com/jwasham/coding-interview-university
 2. https://www.linkedin.com/pulse/average-googler-four-weeks-study-plan-milad-naseri
 3. https://blog.usejournal.com/how-i-got-into-google-161c97913b8b     
