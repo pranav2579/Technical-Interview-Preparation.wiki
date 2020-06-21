@@ -36,7 +36,7 @@
 6. Head first Object Oriented Design (20 days)
 
 
-## Other Links:
+## Other Helpful Links:
 1. https://www.quora.com/How-much-time-did-you-spend-preparing-for-Googles-interviews-Is-everyone-who-got-into-Facebook-Google-etc-really-that-good-to-solve-or-understand-every-classic-algorithm-or-problem/answer/Sief-Khafagi
 2. https://hackernoon.com/anatomy-of-a-system-design-interview-4cb57d75a53f
 3. https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444
