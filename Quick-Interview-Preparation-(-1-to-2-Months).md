@@ -29,11 +29,12 @@
 	3. https://coursehunters.online/t/educative-io-design-gurus-grokking-the-system-design-interview-part-3/581
 	4. https://coursehunters.online/t/educative-io-design-gurus-grokking-the-system-design-interview-part-4/583
 	5. https://coursehunters.online/t/educative-io-design-gurus-grokking-the-system-design-interview-part-5/584
-	6. Very exhaustive list of resources: https://github.com/jwasham/coding-interview-university#system-design-scalability-data-handling
+
 3. System Design Interview - Approach and structure -  https://www.youtube.com/playlist?list=PLA8lYuzFlBqAy6dkZHj5VxUAaqr4vwrka
 4. http://highscalability.com/
 5. Head first Design Patterns including the YouTube lectures (20 days)
 6. Head first Object Oriented Design (20 days)
+7. Very exhaustive list of resources: https://github.com/jwasham/coding-interview-university#system-design-scalability-data-handling
 
 
 ## Other Helpful Links:
