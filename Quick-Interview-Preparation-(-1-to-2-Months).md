@@ -8,10 +8,9 @@
 ## Interview Questions:
 1. Data structures and algorithms made easy in java - Some theory and questions (20 days)
 2. Elements of programming interview in Java - Questions (15 days) 
-3. Cracking the coding interview -  Questions (15 days)
-4. Grokking the Coding Interview:  D:\Important books\Grokking the Coding Interview
-5. GeeksForGeeks for tutorials and company specific questions (30 days) https://www.geeksforgeeks.org/practice-for-cracking-any-coding-interview/
-6. Topcoder tutorials: https://www.topcoder.com/community/competitive-programming/tutorials/
+3. Cracking the coding interview -  Questions (15 days) https://www.educative.io/courses/grokking-the-coding-interview
+4. GeeksForGeeks for tutorials and company-specific questions (30 days) https://www.geeksforgeeks.org/practice-for-cracking-any-coding-interview/
+5. Topcoder tutorials: https://www.topcoder.com/community/competitive-programming/tutorials/
 
 ## If Time permits:
 1. Programming pearls: https://learning.oreilly.com/library/view/programming-pearls-second/9780134498058/
