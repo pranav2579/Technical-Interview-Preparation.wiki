@@ -14,3 +14,6 @@
 1. Programming Pearls:Programming pearls: https://learning.oreilly.com/library/view/programming-pearls-second/9780134498058/
 2. Pragmatic programmer: https://learning.oreilly.com/library/view/the-pragmatic-programmer/9780135956977/f_0017.xhtml
 3. Programming interviews exposed - https://learning.oreilly.com/library/view/programming-interviews-exposed/9781118283400/#toc
+
+# Which Level should i apply for in FAANG
+https://www.levels.fyi/?compare=Microsoft,Amazon,Apple,Facebook,Google&track=Software%20Engineer
