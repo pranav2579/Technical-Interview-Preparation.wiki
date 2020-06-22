@@ -9,6 +9,10 @@
 3. Cracking the coding interview -  Questions (15 days)
 5. GeeksForGeeks for tutorials and company specific questions (30 days) https://www.geeksforgeeks.org/practice-for-cracking-any-coding-interview/
 
+# Important Courses
+1. Grokking system design interviews: https://www.educative.io/courses/grokking-the-system-design-interview
+2. Grokking the Coding Interview: https://www.educative.io/courses/grokking-the-coding-interview
+3. Grokking the Object-Oriented Design Interview: https://www.educative.io/courses/grokking-the-object-oriented-design-interview
 
 # Additional Reading:
 1. Programming Pearls:Programming pearls: https://learning.oreilly.com/library/view/programming-pearls-second/9780134498058/
