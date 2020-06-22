@@ -15,7 +15,7 @@
 3. Grokking the Object-Oriented Design Interview: https://www.educative.io/courses/grokking-the-object-oriented-design-interview
 
 # Additional Reading:
-1. Programming Pearls:Programming pearls: https://learning.oreilly.com/library/view/programming-pearls-second/9780134498058/
+1. Programming Pearls: https://learning.oreilly.com/library/view/programming-pearls-second/9780134498058/
 2. Pragmatic programmer: https://learning.oreilly.com/library/view/the-pragmatic-programmer/9780135956977/f_0017.xhtml
 3. Programming interviews exposed - https://learning.oreilly.com/library/view/programming-interviews-exposed/9781118283400/#toc
 
