@@ -11,6 +11,7 @@ I hope it helps! Good Luck!
 
 # Data Structures and Algorithms:
 
+
 ## Data Structures & Algorithms Book:
 1. ### The Algorithm Design Manual
 	1. Free PDF: http://mimoza.marmara.edu.tr/~msakalli/cse706_12/SkienaTheAlgorithmDesignManual.pdf
