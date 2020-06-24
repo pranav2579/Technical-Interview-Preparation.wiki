@@ -1,6 +1,8 @@
 
 ***
-Hi, I am Pranav. I have compiled the below list based on a lot of web research and going through the countless number of articles from top engineers about technical interview preparations for Google, Facebook, Microsoft and Amazon.
+> Hi, I am Pranav. I am currently working as an Engineer at Microsoft.
+
+I have compiled the below list based on a lot of web research and going through the countless number of articles from top engineers about technical interview preparations for Google, Facebook, Microsoft and Amazon.
 
 ***
 
@@ -80,6 +82,8 @@ Hi, I am Pranav. I have compiled the below list based on a lot of web research a
 3. ### Books:
 	1. Head first Design Patterns:  https://www.amazon.in/dp/9352132777/ref=cm_sw_em_r_mt_dp_U_.6X8Eb4Z5JZKT
 	2. Head first Object Oriented Design: https://www.amazon.in/dp/8184042213/ref=cm_sw_em_r_mt_dp_U_r7X8EbY4V07KS
+
+***
 
 # Preparation Experience Articles:
 1. How to Prepare for Software Engineering Interviews :  https://engineerseekingfire.com/how-to-prepare-for-software-engineering-interviews/
