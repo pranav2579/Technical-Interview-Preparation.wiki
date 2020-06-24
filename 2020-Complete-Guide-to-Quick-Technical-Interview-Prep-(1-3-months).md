@@ -1,4 +1,8 @@
+
+***
 Hi, I am Pranav. I have compiled the below list based on a lot of web research and going through the countless number of articles from top engineers about technical interview preparations for Google, Facebook, Microsoft and Amazon.
+
+***
 
 # Data Structures and Algorithms:
 
@@ -35,6 +39,8 @@ Hi, I am Pranav. I have compiled the below list based on a lot of web research a
 4. Top coder data science tutorials: https://www.topcoder.com/community/competitive-programming/tutorials/
 5. Coding practice: Interview Bit - https://www.interviewbit.com/practice#_=_
 6. A very exhaustive list of resources: https://github.com/jwasham/coding-interview-university#system-design-scalability-data-handling
+
+***
 
 
 # System Design:
@@ -75,7 +81,7 @@ Hi, I am Pranav. I have compiled the below list based on a lot of web research a
 	1. Head first Design Patterns:  https://www.amazon.in/dp/9352132777/ref=cm_sw_em_r_mt_dp_U_.6X8Eb4Z5JZKT
 	2. Head first Object Oriented Design: https://www.amazon.in/dp/8184042213/ref=cm_sw_em_r_mt_dp_U_r7X8EbY4V07KS
 
-## Preparation Experience Articles:
+# Preparation Experience Articles:
 1. How to Prepare for Software Engineering Interviews :  https://engineerseekingfire.com/how-to-prepare-for-software-engineering-interviews/
 2. Google Coding university: https://github.com/jwasham/coding-interview-university
 3. Milad Naseri 4 week plan: https://www.linkedin.com/pulse/average-googler-four-weeks-study-plan-milad-naseri
