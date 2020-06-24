@@ -32,7 +32,7 @@
 3. Programming interviews exposed - https://learning.oreilly.com/library/view/programming-interviews-exposed/9781118283400/#toc
 4. Top coder data science tutorials: https://www.topcoder.com/community/competitive-programming/tutorials/
 5. Coding practice: Interview Bit - https://www.interviewbit.com/practice#_=_
-6. Very exhaustive list of resources: https://github.com/jwasham/coding-interview-university#system-design-scalability-data-handling
+6. A very exhaustive list of resources: https://github.com/jwasham/coding-interview-university#system-design-scalability-data-handling
 
 
 # System Design:
@@ -53,15 +53,15 @@
 	3. https://hackernoon.com/how-not-to-design-netflix-in-your-45-minute-system-design-interview-64953391a054
 2. ### Youtube:
 	1. System Design Interview - Approach and structure -  https://www.youtube.com/playlist?list=PLA8lYuzFlBqAy6dkZHj5VxUAaqr4vwrka
-	2. Building Dynamic Websites – Harvard CS75 (Summer 2012) by David Malan. The linked video is from lecture 9, which summarizes the whole class, but if you want to dive deeper into specific areas, you can also view the rest of the videos in the class
-	3. Distributed Systems in One Lesson by Tim Berglund
-	4. Four Distributed Systems Architectural Patterns by Tim Berglund
-	5. Building Financial Systems on Eventually Consistent DBs by Rahul Pilani
-	6. Gaurev Sen’s YouTube Tutorials
-	7. Tushar Roy – System design
-	8. Success in Tech
-	9. System Design Interview channel
-	10. YouTube playlist with multiple system design videos
+	2. David Malan Youtube lecture – https://youtu.be/-W9F__D3oY4
+	3. Distributed Systems in One Lesson by Tim Berglund: https://youtu.be/Y6Ev8GIlbxc
+	4. Four Distributed Systems Architectural Patterns by Tim Berglund: https://www.youtube.com/watch?v=tpspO9K28PM
+	5. Building Financial Systems on Eventually Consistent DBs by Rahul Pilani: https://www.youtube.com/watch?v=KH0l8QqhzYk
+	6. Gaurev Sen’s YouTube Tutorials: https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX
+	7. Tushar Roy – System design: https://www.youtube.com/playlist?list=PLrmLmBdmIlps7GJJWW9I7N0P0rB0C3eY2
+	8. Success in Tech: https://www.youtube.com/playlist?list=PLA8lYuzFlBqAy6dkZHj5VxUAaqr4vwrka
+	9. System Design Interview channel: https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ/videos
+	10. YouTube playlist with multiple system design videos: https://www.youtube.com/playlist?list=PL73KFetZlkJSZ9vTDSJ1swZhe6CIYkqTL
 
 ## Additional Resources if you have more time:
 1. High Scalability: http://highscalability.com/
