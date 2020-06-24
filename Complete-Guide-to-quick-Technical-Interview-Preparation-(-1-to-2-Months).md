@@ -42,7 +42,7 @@
 
 ## System Design Concepts: 
 1. System Design Primer: https://github.com/donnemartin/system-design-primer#step-1-review-the-scalability-video-lecture
-2. Grokking system design interviews: https://www.educative.io/courses/grokking-the-system-design-interview (10 days) The course in 5 links:
+2. Grokking system design interviews: https://www.educative.io/courses/grokking-the-system-design-interview .The course in 5 links:
 	1. https://coursehunters.online/t/educative-io-design-gurus-grokking-the-system-design-interview-part-1/579
 	2. https://coursehunters.online/t/educative-io-design-gurus-grokking-the-system-design-interview-part-2/580
 	3. https://coursehunters.online/t/educative-io-design-gurus-grokking-the-system-design-interview-part-3/581
