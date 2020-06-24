@@ -1,3 +1,5 @@
+Hi, I am Pranav. I have compiled the below list based on a lot of web research and going through the countless number of articles from top engineers about technical interview preparations for Google, Facebook, Microsoft and Amazon.
+
 # Data Structures and Algorithms:
 
 ## Data Structures & Algorithms Book:
