@@ -47,7 +47,7 @@
 4. System Design Cheatsheet: https://gist.github.com/vasanthk/485d1c25737e8e72759f
 
 ## System Design questions:
-1.###  HackerNoon Articles:
+1. ###  HackerNoon Articles:
 	1. https://hackernoon.com/anatomy-of-a-system-design-interview-4cb57d75a53f
 	2. https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444
 	3. https://hackernoon.com/how-not-to-design-netflix-in-your-45-minute-system-design-interview-64953391a054
