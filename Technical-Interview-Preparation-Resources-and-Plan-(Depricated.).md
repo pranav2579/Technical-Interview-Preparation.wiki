@@ -1,3 +1,7 @@
+# This content is deprecated. Please goto
+
+# https://github.com/pranav2579/Technical-Interview-Preparation/wiki/2020-Complete-Guide-to-Quickly-Prepare-for-Google,-Microsoft,-Facebook,-Apple-and-Amazon-Interviews-(1-to-3-months)
+
 Welcome to the Technical-Interview-Preparation wiki! I have prepared a wiki page for the list of resources, books and MOOCS which are useful for technical interview preparation for top companies like Google, Facebook, Amazon, Microsoft, Twitter and others.
 
 # Preparation Material, Courses and Links:
