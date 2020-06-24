@@ -1,8 +1,8 @@
 
 ***
-> Hi, I am Pranav. I am currently working as an Engineer at Microsoft.
+> > Hi, I am Pranav. I am currently working as an Engineer at Microsoft.
 
-I have compiled the below list based on a lot of web research and going through the countless number of articles from top engineers about technical interview preparations for Google, Facebook, Microsoft and Amazon.
+> I have compiled the below list based on a lot of web research and going through the countless number of articles from top engineers about technical interview preparations for Google, Facebook, Microsoft and Amazon.
 
 ***
 
