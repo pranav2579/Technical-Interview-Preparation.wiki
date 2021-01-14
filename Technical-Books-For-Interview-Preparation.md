@@ -4,9 +4,9 @@
 
 
 # Interview Questions:
-1. Data structures and algorithms made easy in Java - (20 days)
-2. Elements of programming interview in Java - Questions (15 days) 
-3. Cracking the coding interview -  Questions (15 days)
+1. Data structures and algorithms made easy in Java 
+2. Elements of programming interview in Java - Questions 
+3. Cracking the coding interview -  Questions 
 5. GeeksForGeeks for tutorials and company specific questions (30 days) https://www.geeksforgeeks.org/practice-for-cracking-any-coding-interview/
 
 # Important Courses
@@ -19,5 +19,5 @@
 2. Pragmatic programmer: https://learning.oreilly.com/library/view/the-pragmatic-programmer/9780135956977/f_0017.xhtml
 3. Programming interviews exposed - https://learning.oreilly.com/library/view/programming-interviews-exposed/9781118283400/#toc
 
-# Which Level should i apply for in FAANG
+# Which Level should I apply for in FAANG
 https://www.levels.fyi/?compare=Microsoft,Amazon,Apple,Facebook,Google&track=Software%20Engineer
